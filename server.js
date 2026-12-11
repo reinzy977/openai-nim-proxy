@@ -14,17 +14,17 @@ const NIM_API_BASE = process.env.NIM_API_BASE || 'https://integrate.api.nvidia.c
 const NIM_API_KEY = process.env.NIM_API_KEY;
 
 // Show the model's reasoning inside <think> tags (keep true so you see something while it thinks)
-const SHOW_REASONING = false;
+const SHOW_REASONING = true;
 // Leave false (the guide says never turn this on)
 const ENABLE_THINKING_MODE = false;
 
 // Names you type in Janitor -> real NVIDIA model IDs (free ones only)
 const MODEL_MAPPING = {
-  'gpt-3.5-turbo': 'mistralai/mistral-large-4-1t-a52b',
+  'gpt-3.5-turbo': 'stepfun-ai/step-5-preview',
   'gpt-4o': 'moonshotai/kimi-k3.1-pro',
   'gpt-4-turbo': 'z-ai/glm-5.3-flash',
   'gpt-4': 'minimaxai/minimax-m3.1-flash',
-  'gemini-pro': 'google/gemma-4-31b-it',
+  'gemini-pro': 'thinkingmachines/inkling-2-small',
   'gpt-oss': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'gpt-5': 'nvidia/nemotron-3-ultra-550b-a55b'
 };
