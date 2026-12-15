@@ -24,7 +24,7 @@ const MODEL_MAPPING = {
   'gpt-4o': 'moonshotai/kimi-k3.1-pro',
   'gpt-4-turbo': 'z-ai/glm-5.3-flash',
   'gpt-4': 'minimaxai/minimax-m3.1-flash',
-  'gemini-pro': 'thinkingmachines/inkling-2-small',
+  'gemini-pro': 'qwen/qwen4-35b-a3b',
   'gpt-oss': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'gpt-5': 'nvidia/nemotron-3-ultra-550b-a55b'
 };
